@@ -1,0 +1,9 @@
+Does a model that scores well under a random split still work when you
+simulate prospective use?
+
+- Target: TYK2
+- Data: ChEMBL bioactivity
+- Models: ECFP + gradient boosting, GNN, structure-based rescoring
+- Evaluation: random split vs scaffold split vs publication-date split
+
+Status: week 1
